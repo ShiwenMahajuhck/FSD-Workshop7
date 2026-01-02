@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f6f8;
+}
+
+/* Themes */
+.light {
+    background: #f4f6f8;
+    color: #333;
+}
+
+.dark {
+    background: #121212;
+    color: #fff;
+}
+
+/* Form box */
+form {
+    width: 300px;
+    padding: 25px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.dark form {
+    background: #1e1e1e;
+}
+
+/* Inputs */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.dark input,
+.dark select {
+    background: #2a2a2a;
+    color: #fff;
+    border-color: #444;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #4f8cff;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3b74d8;
+}
